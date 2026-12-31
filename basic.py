@@ -130,12 +130,92 @@
     
 # print(bill)
 
-a=int(input("enter number"))
-b=int(input("enter number"))
-c=int(input("enter number"))
+# a=int(input("enter number"))
+# b=int(input("enter number"))
+# c=int(input("enter number"))
 
-if (a+b>c) and(a+c>b) and(b+c>a):
-    if a==b==c:
-        print("equilateral")
-    elif (a==b) or (b==c)or (a==c):
-        print("isosceles")    
+# if (a+b>c) and(a+c>b) and(b+c>a):
+#     if a==b==c:
+#         print("equilateral")
+#     elif (a==b) or (b==c)or (a==c):
+#         print("isosceles")    
+
+# for i in range(1,101):
+#     if i%2==0:
+#         print(i)
+
+# for  i in range(1,101):
+#     if i%2 !=0:
+#         print(i)
+
+# num=int(input("Enter num: "))
+# for i in range(1,11):
+#     print(num*i)
+
+# num=int(input("enter number"))
+# sumn=num*(num+1)//2
+# print(sumn)
+
+# sumn=0
+# for i in range(1,num+1):
+#     sumn=sumn+i
+# print(sumn)
+
+# num=int(input("enter number"))
+# mul=1
+# for i in range(1,num+1):
+#     mul=mul*i
+# print(mul)
+
+# num=int(input("enter number "))
+# count=0
+# if num==0:
+#     print(1)
+# else:
+#     while num>0:
+#         num=num//10
+#         count += 1 
+        
+#     print(count)
+
+
+# num=int(input("enter num:"))
+# rev=0
+# if num==0:
+#     print(0)
+# else:
+#     while num>0:
+#         rem=num%10
+#         rev=rev*10+rem
+#         num=num//10
+#     print(rev)
+
+# num=int(input("enter number: "))
+# sum=0
+# if num==0:
+#     print(0)
+# else:
+#     while num>0:
+#         rem=num%10
+#         sum=sum+rem
+#         num=num//10
+#     print(sum)
+        
+    
+# num=int(input("enter number"))
+# a=0
+# b=1
+# print(a)
+# print(b)
+# for i in range(num-2):
+#     c=a+b
+#     print(c)
+#     a=b
+#     b=c
+
+n=10
+a,b=0,1
+for i in range(n):
+    print(a,end=" ")
+    a,b=b,a+b 
+    
